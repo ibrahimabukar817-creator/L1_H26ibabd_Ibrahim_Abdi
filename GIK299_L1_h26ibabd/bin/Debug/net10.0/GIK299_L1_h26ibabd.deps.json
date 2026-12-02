@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GIK299_L1_h26ibabd/1.0.0": {
+        "runtime": {
+          "GIK299_L1_h26ibabd.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GIK299_L1_h26ibabd/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

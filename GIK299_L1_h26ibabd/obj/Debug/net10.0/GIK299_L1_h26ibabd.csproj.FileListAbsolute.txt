@@ -1,0 +1,14 @@
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/bin/Debug/net10.0/GIK299_L1_h26ibabd
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/bin/Debug/net10.0/GIK299_L1_h26ibabd.deps.json
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/bin/Debug/net10.0/GIK299_L1_h26ibabd.runtimeconfig.json
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/bin/Debug/net10.0/GIK299_L1_h26ibabd.dll
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/bin/Debug/net10.0/GIK299_L1_h26ibabd.pdb
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/GIK299_L1_h26ibabd.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/GIK299_L1_h26ibabd.AssemblyInfoInputs.cache
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/GIK299_L1_h26ibabd.AssemblyInfo.cs
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/GIK299_L1_h26ibabd.csproj.CoreCompileInputs.cache
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/GIK299_L1_h26ibabd.dll
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/refint/GIK299_L1_h26ibabd.dll
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/GIK299_L1_h26ibabd.pdb
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/GIK299_L1_h26ibabd.genruntimeconfig.cache
+/Users/ibrahimabdi/Minfortaprogram/GIK299_L1_h26ibabd/GIK299_L1_h26ibabd/obj/Debug/net10.0/ref/GIK299_L1_h26ibabd.dll
